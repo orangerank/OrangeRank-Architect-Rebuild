@@ -44,12 +44,12 @@ export default function HomePage() {
                   <span className="text-brand">$149</span> · one-time · secure checkout
                 </p>
                 <div className="mt-auto flex flex-col gap-3 pt-8">
-                  <CtaLink href="/get-your-orange-score" size="lg" className="w-full">
-                    Get Your Orange Score
+                  <CtaLink href="/ai-visibility" size="lg" className="w-full">
+                    Explore AI Visibility Assessment
                     <ArrowRight className="size-4" aria-hidden="true" />
                   </CtaLink>
-                  <Link href="/ai-visibility" className="inline-flex h-10 items-center justify-center text-sm font-semibold text-white underline decoration-brand/70 underline-offset-4 hover:decoration-brand">
-                    See the assessment
+                  <Link href="/get-your-orange-score" className="inline-flex h-10 items-center justify-center text-sm font-semibold text-white underline decoration-brand/70 underline-offset-4 hover:decoration-brand">
+                    Get your score
                   </Link>
                 </div>
               </article>
@@ -62,17 +62,18 @@ export default function HomePage() {
                   For companies that sell to other businesses and need more pipeline. A 7-agent AI sales team finds, qualifies and pitches prospects, with your approval on every send.
                 </p>
                 <div className="mt-auto flex flex-col gap-3 pt-8">
+                  <CtaLink href="/ai-workforce-systems" size="lg" className="w-full">
+                    Explore AI Workforce Systems
+                    <ArrowRight className="size-4" aria-hidden="true" />
+                  </CtaLink>
                   <a
                     href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3mlLOcRhGEcE9dza0AlNpMdzBfRxmTcWaq2Kc3kiuaZ1BjmeJdFnzyswfnzAqGXZ9UxzQtLcKM"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-brand px-6 text-[15px] font-semibold text-black hover:bg-brand-light"
+                    className="inline-flex h-10 items-center justify-center text-sm font-semibold text-white underline decoration-brand/70 underline-offset-4 hover:decoration-brand"
                   >
                     Book a discovery call
                   </a>
-                  <Link href="/ai-workforce-systems" className="inline-flex h-10 items-center justify-center text-sm font-semibold text-white underline decoration-brand/70 underline-offset-4 hover:decoration-brand">
-                    See AI Workforce Systems
-                  </Link>
                   <a href="mailto:hello@getorangerank.com" className="text-center text-sm text-[#C8C8C8] underline decoration-white/30 underline-offset-4 hover:text-white">
                     hello@getorangerank.com
                   </a>

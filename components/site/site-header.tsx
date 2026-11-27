@@ -8,7 +8,7 @@ import { Logo } from './logo'
 import { CtaLink } from './cta-link'
 
 const navItems = [
-  { href: '/ai-visibility', label: 'AI Visibility' },
+  { href: '/ai-visibility', label: 'AI Visibility Assessment' },
   { href: '/ai-workforce-systems', label: 'AI Workforce Systems' },
 ]
 
@@ -32,7 +32,7 @@ export function SiteHeader() {
                   <Link
                     href={item.href}
                     aria-current={active ? 'page' : undefined}
-                    className={`rounded-full px-3.5 py-2 text-sm font-semibold transition-colors hover:text-white ${active ? 'text-white' : 'text-[#C8C8C8]'}`}
+                    className={`rounded-full px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition-colors hover:text-white ${active ? 'text-brand' : 'text-white'}`}
                   >
                     {item.label}
                   </Link>
@@ -58,6 +58,22 @@ export function SiteHeader() {
         </button>
       </div>
 
+      <nav aria-label="Offerings" className="grid grid-cols-2 border-t border-white/[0.08] bg-black lg:hidden">
+        {navItems.map((item) => {
+          const active = pathname === item.href
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-current={active ? 'page' : undefined}
+              className={`px-3 py-3 text-center text-sm font-semibold leading-snug hover:text-white ${active ? 'text-brand' : 'text-white'} ${item.href === '/ai-workforce-systems' ? 'border-l border-white/[0.08]' : ''}`}
+            >
+              {item.label}
+            </Link>
+          )
+        })}
+      </nav>
+
       {open && (
         <nav id="mobile-nav" aria-label="Mobile" className="border-t border-white/[0.08] bg-black lg:hidden">
           <ul className="flex flex-col gap-1 px-5 py-4">
@@ -66,7 +82,7 @@ export function SiteHeader() {
                 <Link
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="block rounded-lg px-3 py-3 text-base font-semibold text-[#C8C8C8] hover:bg-white/[0.04] hover:text-white"
+                  className="block rounded-lg px-3 py-3 text-base font-semibold text-white hover:bg-white/[0.04]"
                 >
                   {item.label}
                 </Link>
