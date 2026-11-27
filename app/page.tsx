@@ -63,7 +63,9 @@ export default function HomePage() {
                 </p>
                 <div className="mt-auto flex flex-col gap-3 pt-8">
                   <a
-                    href="mailto:hello@getorangerank.com"
+                    href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3mlLOcRhGEcE9dza0AlNpMdzBfRxmTcWaq2Kc3kiuaZ1BjmeJdFnzyswfnzAqGXZ9UxzQtLcKM"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-brand px-6 text-[15px] font-semibold text-black hover:bg-brand-light"
                   >
                     Book a discovery call
@@ -71,6 +73,9 @@ export default function HomePage() {
                   <Link href="/ai-workforce-systems" className="inline-flex h-10 items-center justify-center text-sm font-semibold text-white underline decoration-brand/70 underline-offset-4 hover:decoration-brand">
                     See AI Workforce Systems
                   </Link>
+                  <a href="mailto:hello@getorangerank.com" className="text-center text-sm text-[#C8C8C8] underline decoration-white/30 underline-offset-4 hover:text-white">
+                    hello@getorangerank.com
+                  </a>
                 </div>
               </article>
             </div>

@@ -300,6 +300,8 @@ test('workforce page keeps confirmed name and email, and the remaining Chris dec
   const page = readFileSync('app/ai-workforce-systems/page.tsx', 'utf8')
   assert.equal((page.match(/TODO\(chris\)/g) || []).length, 3)
   assert.match(page, /mailto:hello@getorangerank.com/)
+  assert.match(page, /https:\/\/calendar\.google\.com\/calendar\/u\/0\/appointments\/schedules\/AcZssZ3mlLOcRhGEcE9dza0AlNpMdzBfRxmTcWaq2Kc3kiuaZ1BjmeJdFnzyswfnzAqGXZ9UxzQtLcKM/)
+  assert.match(page, /target="_blank"/)
   assert.equal(page.includes('chris@getorangerank.com'), false)
   assert.match(page, /AI Workforce Systems/)
   assert.match(page, /Book a discovery call/)

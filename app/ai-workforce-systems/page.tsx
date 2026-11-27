@@ -64,10 +64,15 @@ const deliverables = [
   'Optimization Plan',
 ]
 
+const discoveryBookingUrl =
+  'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3mlLOcRhGEcE9dza0AlNpMdzBfRxmTcWaq2Kc3kiuaZ1BjmeJdFnzyswfnzAqGXZ9UxzQtLcKM'
+
 function DiscoveryLink({ className = '' }: { className?: string }) {
   return (
     <a
-      href="mailto:hello@getorangerank.com"
+      href={discoveryBookingUrl}
+      target="_blank"
+      rel="noopener noreferrer"
       className={`inline-flex h-12 w-full items-center justify-center rounded-full bg-brand px-6 text-[15px] font-semibold text-black hover:bg-brand-light sm:w-auto ${className}`}
     >
       Book a discovery call

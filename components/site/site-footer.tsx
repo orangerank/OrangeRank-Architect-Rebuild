@@ -9,7 +9,11 @@ const columns = [
       { label: 'AI Visibility Assessment', href: '/ai-visibility' },
       { label: 'Get Your Orange Score', href: '/get-your-orange-score' },
       { label: 'AI Workforce Systems', href: '/ai-workforce-systems' },
-      { label: 'Book a discovery call', href: 'mailto:hello@getorangerank.com' },
+      {
+        label: 'Book a discovery call',
+        href: 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3mlLOcRhGEcE9dza0AlNpMdzBfRxmTcWaq2Kc3kiuaZ1BjmeJdFnzyswfnzAqGXZ9UxzQtLcKM',
+        external: true,
+      },
     ],
   },
   {
@@ -58,7 +62,11 @@ export function SiteFooter() {
                 <ul className="mt-4 flex flex-col gap-2.5">
                   {col.links.map((l) => (
                     <li key={l.label}>
-                      <a href={l.href} className="text-sm text-[#C8C8C8] transition-colors hover:text-white">
+                      <a
+                        href={l.href}
+                        {...('external' in l && l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                        className="text-sm text-[#C8C8C8] transition-colors hover:text-white"
+                      >
                         {l.label}
                       </a>
                     </li>
