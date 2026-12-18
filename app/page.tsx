@@ -59,7 +59,7 @@ export default function HomePage() {
                 <h2 className="mt-3 text-2xl font-bold uppercase tracking-[0.04em] text-white sm:text-3xl">AI Workforce Systems</h2>
                 <p className="mt-2 text-lg font-semibold text-white">Get more B2B deals</p>
                 <p className="mt-4 text-base leading-relaxed text-[#C8C8C8]">
-                  For companies that sell to other businesses and need more pipeline. A 7-agent AI sales team finds, qualifies and pitches prospects, with your approval on every send.
+                  One assistant you talk to. Specialized AI bots do the work behind the scenes, and nothing goes out without your OK.
                 </p>
                 <div className="mt-auto flex flex-col gap-3 pt-8">
                   <CtaLink href="/ai-workforce-systems" size="lg" className="w-full">
