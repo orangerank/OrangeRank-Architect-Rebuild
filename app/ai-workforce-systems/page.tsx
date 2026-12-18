@@ -208,22 +208,13 @@ export default function AiWorkforceSystemsPage() {
           <Container>
             <div className="rounded-3xl border border-brand/40 bg-black p-6 sm:p-10">
               {/* TODO(chris): Pricing is not approved for publication. No dollar figures. Interim wording only. */}
-              <h2 id="pricing-title" className="text-3xl font-bold tracking-tight text-white">See it work on your business.</h2>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#C8C8C8]">
-                Book a discovery conversation. We&apos;ll show you what you&apos;d ask for and what happens next.
-              </p>
+              <h2 id="pricing-title" className="text-3xl font-bold tracking-tight text-white">Pricing</h2>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#C8C8C8]">
                 Scoped after discovery: one-time build plus monthly management.
               </p>
               <div className="mt-8">
                 <DiscoveryLink />
               </div>
-              <p className="mt-6 text-sm text-[#C8C8C8]">
-                <span className="font-semibold text-white">Chris Demko · OrangeRank</span>
-              </p>
-              <p className="mt-1 text-sm text-[#C8C8C8]">
-                <span className="font-semibold text-white">Connor McClanahan · OrangeRank</span>
-              </p>
             </div>
           </Container>
         </section>
