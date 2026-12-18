@@ -208,9 +208,9 @@ export default function AiWorkforceSystemsPage() {
           <Container>
             <div className="rounded-3xl border border-brand/40 bg-black p-6 sm:p-10">
               {/* TODO(chris): Pricing is not approved for publication. No dollar figures. Interim wording only. */}
-              <h2 id="pricing-title" className="text-3xl font-bold tracking-tight text-white">Pricing</h2>
+              <h2 id="pricing-title" className="text-3xl font-bold tracking-tight text-white">See it work on your business.</h2>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#C8C8C8]">
-                Scoped after discovery: one-time build plus monthly management.
+                Book a discovery conversation. We&apos;ll show you what you&apos;d ask for and what happens next.
               </p>
               <div className="mt-8">
                 <DiscoveryLink />
